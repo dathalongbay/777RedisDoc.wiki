@@ -7,3 +7,4 @@
 ### https://www.udemy.com/build-complex-express-sites-with-redis-and-socket-io/?ranMID=39197&ranEAID=Fh5UMknfYAU&ranSiteID=Fh5UMknfYAU-4KY7a_Vdda6kvLFD_BsPSA&LSNPUBID=Fh5UMknfYAU
 ### https://www.infoworld.com/article/3230455/how-to-use-redis-for-real-time-metering-applications.html
 ### https://www.slideshare.net/dvirsky/kicking-ass-with-redis
+### https://kb.objectrocket.com/redis/how-to-use-redis-datatypes-in-php-part-2-589
