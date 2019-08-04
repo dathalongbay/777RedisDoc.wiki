@@ -5,3 +5,4 @@
 ### https://dzone.com/search?page=1
 ### https://dzone.com/articles/sql-access-to-redis-data
 ### https://www.udemy.com/build-complex-express-sites-with-redis-and-socket-io/?ranMID=39197&ranEAID=Fh5UMknfYAU&ranSiteID=Fh5UMknfYAU-4KY7a_Vdda6kvLFD_BsPSA&LSNPUBID=Fh5UMknfYAU
+### https://www.infoworld.com/article/3230455/how-to-use-redis-for-real-time-metering-applications.html
