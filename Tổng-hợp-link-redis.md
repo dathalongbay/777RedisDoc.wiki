@@ -8,3 +8,6 @@
 ### https://www.infoworld.com/article/3230455/how-to-use-redis-for-real-time-metering-applications.html
 ### https://www.slideshare.net/dvirsky/kicking-ass-with-redis
 ### https://kb.objectrocket.com/redis/how-to-use-redis-datatypes-in-php-part-2-589
+### https://hotexamples.com/examples/-/Redis/hSet/php-redis-hset-method-examples.html
+### https://www.w3resource.com/redis/redis-hset-key-field-value.php
+### https://kubernetes.io/docs/tutorials/stateless-application/guestbook/#start-up-the-redis-master
