@@ -5,3 +5,10 @@
 ###  SET: tập hợp các string (không được sắp xếp). Redis hỗ trợ các thao tác thêm, đọc, xóa từng phần tử, kiểm tra sự xuất hiện của phần tử trong tập hợp. Ngoài ra Redis còn hỗ trợ các phép toán tập hợp, gồm intersect/union/difference.
 ### HASH: lưu trữ hash table của các cặp key-value, trong đó key được sắp xếp ngẫu nhiên, không theo thứ tự nào cả. Redis hỗ trợ các thao tác thêm, đọc, xóa từng phần tử, cũng như đọc tất cả giá trị. Gần giống với kiểu dữ liệu object
 ###  ZSET (sorted set): là 1 danh sách, trong đó mỗi phần tử là map của 1 string (member) và 1 floating-point number (score), danh sách được sắp xếp theo score này. Redis hỗ trợ thao tác thêm, đọc, xóa từng phần tử, lấy ra các phần tử dựa theo range của score hoặc của string. ( gần giống như kiểu dữ liệu trong elasticsearch có score tương ứng với độ phù hợp của 1 từ khóa )
+### Ứng dụng vào dự án hiện tại như thế nào?
+### Hiện nay có rất nhiều website sử dụng Redis để caching cho website của mình từ những cơ sở dữ liệu như MySQL đã quá nặng nề. Giúp làm tăng tốc quá trình đọc dữ liệu, do Redis đọc dữ liệu từ RAM cho nên tốc độ truy xuất nhanh hơn, giảm thời gian tải trang cho website của mình.
+### Khi có bất kỳ thay đổi về dữ liệu như Update, Insert, Delete trong MySQL thì hệ thống sẽ đồng thời cập nhật dữ liệu trên Redis để giúp dữ liệu có thể đồng bộ được với nhau.
+### Hoặc các bạn có thể sử dụng Redis để làm hệ thống Tracking cho website của mình, do Redis hỗ trợ đọc ghi rất nhanh cho nên chúng ta có thể làm hệ thống đếm view cho website.
+### Để có thể quản lý được Redis bằng giao diện web các bạn có thể sử dụng công cụ phpRedisAdmin: https://github.com/erikdubbelboer/phpRedisAdmin để quản lý các database.
+
+
