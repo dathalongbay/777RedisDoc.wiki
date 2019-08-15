@@ -13,3 +13,4 @@
 ### https://kubernetes.io/docs/tutorials/stateless-application/guestbook/#start-up-the-redis-master
 ### https://github.com/PacktPublishing
 ### http://dammelaptrinh.com/redis-kieu-du-lieu.html
+### https://tech.vccloud.vn/redis-la-gi-20190322143131043.htm
