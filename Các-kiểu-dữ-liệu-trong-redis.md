@@ -11,5 +11,6 @@
 ### Hoặc các bạn có thể sử dụng Redis để làm hệ thống Tracking cho website của mình, do Redis hỗ trợ đọc ghi rất nhanh cho nên chúng ta có thể làm hệ thống đếm view cho website.
 ### Để có thể quản lý được Redis bằng giao diện web các bạn có thể sử dụng công cụ phpRedisAdmin: https://github.com/erikdubbelboer/phpRedisAdmin để quản lý các database.
 ### https://github.com/erikdubbelboer/phpRedisAdmin
+### https://www.kdata.vn/tin-tuc/chon-loai-co-so-du-lieu-phu-hop-cho-du-an-cua-ban-tuong-de-ma-kho
 
 
