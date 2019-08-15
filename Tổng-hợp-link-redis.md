@@ -14,3 +14,10 @@
 ### https://github.com/PacktPublishing
 ### http://dammelaptrinh.com/redis-kieu-du-lieu.html
 ### https://tech.vccloud.vn/redis-la-gi-20190322143131043.htm
+### https://www.linode.com/docs/development/
+### https://www.linode.com/docs/databases/redis/
+### https://www.linode.com/docs/
+### https://www.digitalocean.com/community/tutorials/how-to-install-and-use-redis
+
+
+
