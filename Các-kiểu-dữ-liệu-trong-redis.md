@@ -10,5 +10,6 @@
 ### Khi có bất kỳ thay đổi về dữ liệu như Update, Insert, Delete trong MySQL thì hệ thống sẽ đồng thời cập nhật dữ liệu trên Redis để giúp dữ liệu có thể đồng bộ được với nhau.
 ### Hoặc các bạn có thể sử dụng Redis để làm hệ thống Tracking cho website của mình, do Redis hỗ trợ đọc ghi rất nhanh cho nên chúng ta có thể làm hệ thống đếm view cho website.
 ### Để có thể quản lý được Redis bằng giao diện web các bạn có thể sử dụng công cụ phpRedisAdmin: https://github.com/erikdubbelboer/phpRedisAdmin để quản lý các database.
+### https://github.com/erikdubbelboer/phpRedisAdmin
 
 
