@@ -12,3 +12,4 @@
 ### https://www.w3resource.com/redis/redis-hset-key-field-value.php
 ### https://kubernetes.io/docs/tutorials/stateless-application/guestbook/#start-up-the-redis-master
 ### https://github.com/PacktPublishing
+### http://dammelaptrinh.com/redis-kieu-du-lieu.html
